@@ -1,0 +1,447 @@
+.space-mono-regular {
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+   margin: 0 auto;
+   padding: 0px;
+   min-height: 100vh;
+   display: flex;
+   flex-direction: column;
+   background-size: cover;
+   background-repeat: no-repeat;
+   text-align: center;
+   font-family: "Noto Sans TC", sans-serif;
+}
+
+table {
+   margin: 0 auto;
+   width: 600px;
+   border-collapse: collapse;
+   font-size: 20px;
+}
+
+td {
+   padding: 12px;
+   border: 1px solid #ddd;
+}
+
+.fixed-back-container {
+   position: fixed;   /* 👑 固定定位：不論網頁怎麼滾動，都固定在螢幕的特定位置 */
+   bottom: 40px;      /* 距離瀏覽器底部 40 像素 */
+   right: 40px;       /* 距離瀏覽器右側 40 像素 */
+   z-index: 9999;     /* 確保它永遠浮在卡片的最上層，不會被遮住 */
+}
+
+.circular-button {
+   display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%; /* 👑 維持完美的圓形 */
+    
+    /* 👑 關鍵魔法：讓長方形圖片完美等比例填滿圓形，且置中顯示 */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #4564f1; /* 預設底色，如果圖片沒載入時顯示 */
+    
+    font-size: 44px;
+    font-family: "Noto Sans TC", sans-serif;
+    font-weight: 400;
+    text-decoration: none;
+    cursor: pointer;
+    position: relative;
+   /* 💡 確保動畫過渡平滑，把 transform 和 box-shadow 也加進來 */
+    transition: all 0.3s ease; 
+    
+    /* 👑 關鍵魔法 1：為按鈕本體加上質感陰影 (X偏移 Y偏移 模糊程度 顏色) */
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+
+.button-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    /* 不需要設定寬度，讓裡面的 300px 圓形去撐開就好 */
+}
+
+/* 按鈕正下方的專屬標籤文字 */
+.btn-label {
+    font-family: "Noto Sans TC", sans-serif;
+    font-size: 20px;          /* 文字大小 */
+    font-weight: 400;         
+    color: #ffffff;           
+    margin-top: 25px;         /* 👑 控制這行字跟上方圓形按鈕的距離 */
+    letter-spacing: 2px;      
+    
+    /* 滑鼠移過去的過場動畫設定（選用，讓文字跟按鈕有點互動感） */
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* 💡 加碼小巧思：當滑鼠移到這整個群組時，底下的文字會微微變色並往上靠 */
+.button-group:hover .btn-label {
+    transform: scale(1.1); /* 微微往上浮動跟按鈕靠近 */
+}
+
+#btn-uiux {
+    background-image: url('UIUX.png'); /* 替換成你的第一張圖片檔名 */
+}
+
+#btn-physical {
+    background-image: url('Physic.png'); /* 替換成你的第二張圖片檔名 */
+}
+
+#btn-visual {
+    background-image: url('Visual.png'); /* 替換成你的第三張圖片檔名 */
+}  
+/* ==========================================
+   💡 實物設計頁面 (physical.php) 的按鈕圖片
+========================================== */
+#btn-phys-insp {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url('Idea.png');
+}
+
+#btn-phys-tut {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url('Teach.png');
+}
+
+#btn-phys-mat {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url('Material.png');
+}
+/* 💡 新增：當滑鼠移過去時，將原本的標題文字變成「透明」 */
+.circular-button:hover {
+   box-shadow: 0 20px 35px rgba(0, 0, 0, 0.6);
+   transform: scale(1.1); /* 往上浮動 8 像素 */
+}
+
+/* 💡 新增：利用 ::after 偽元素來製作介紹詞 */
+.circular-button::after {
+   content: attr(data-hover); 
+   position: absolute;
+   top: 0;     /* 💡 貼緊頂部 */
+   left: 0;    /* 💡 貼緊左側 */
+   width: 100%;  /* 💡 撐滿寬度 */
+   height: 100%; /* 💡 撐滿高度 */
+   display: flex; /* 💡 讓介紹詞也能在圓圈裡完美置中 */
+   align-items: center;
+   justify-content: center;
+   color: white; 
+   font-size: 24px; 
+   font-weight: 400;
+   opacity: 0; 
+   transition: opacity 0.3s ease; 
+   padding: 0 30px; 
+   box-sizing: border-box; /* 💡 防止 padding 撐破絕對定位的圓圈 */
+   line-height: 1.5;
+   background-color: rgba(0, 0, 0, 0.6);
+   border-radius: 50%;
+}
+
+/* 💡 新增：滑鼠移過去時，介紹詞浮現 (透明度變 1) */
+.circular-button:hover::after {
+   box-shadow: 0 20px 35px rgba(0, 0, 0, 0.6);
+   opacity: 1;
+}
+
+.square-button {
+   display: inline-flex;
+   align-items: center;
+   justify-content: center;
+   width: 120px;
+   height: 50px;
+   background-color: #000000;
+   color: white;
+   font-family: "Noto Sans TC", sans-serif;
+   text-decoration: none;
+   cursor: pointer;
+}
+
+.circular-button-container {
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: center;
+   gap: 5%;
+   margin-top: 10%;
+}
+
+.square-button-container {
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   justify-content: center;
+   margin-top: auto;
+   margin-bottom: 2%;
+}
+
+/* ==========================================
+   💡 零時差流暢版開場動畫（刪除開頭停頓）
+========================================== */
+
+#intro-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100vw; height: 100vh;
+    background-color: #111111;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 1;
+    transition: opacity 0.6s ease, transform 0.8s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+#intro-overlay.fade-out {
+   transform: translateY(-100%);
+    opacity: 1;
+    pointer-events: none;
+}
+
+.intro-content {
+    text-align: center;
+}
+
+/* 藍色大字：一開網頁就立刻一邊放大、一邊上移 */
+.intro-title {
+    font-family: "Space Mono", monospace;
+    font-size: 54px;
+    letter-spacing: 6px;
+    color: #4564f1;
+    margin: 0;
+    display: block;
+    /* 縮短總時間至 2 秒，讓整體節奏更緊湊俐落 */
+    animation: titleScaleAndMove 2s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+/* 介紹詞：緊跟在大字後面浮現 */
+.intro-subtitle {
+    font-family: "Noto Sans TC", sans-serif;
+    font-size: 25px;
+    font-weight: 500;
+    color: #888888;
+    letter-spacing: 3px;
+    margin: 0;
+    display: block;
+    opacity: 0; 
+    animation: subtitleFadeIn 2s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}
+
+/* ==========================================
+   🎬 全新無停頓腳本（Keyframes）
+========================================== */
+
+@keyframes titleScaleAndMove {
+    0% {
+        opacity: 0;
+        transform: translateY(0px) scale(1); /* 1. 畫面開啟瞬間 */
+    }
+    20% {
+        opacity: 1; /* 2. 極速淡入完成，此時已經一邊在放大了 */
+    }
+    40%{
+        opacity: 1;
+        transform: translateY(0px) scale(2); /* 3. 全程毫無停頓，直接滑行到最終定位 */
+    }
+    80% {
+        opacity: 1;
+        transform: translateY(-35px) scale(2); /* 3. 全程毫無停頓，直接滑行到最終定位 */
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(-35px) scale(2); /* 3. 全程毫無停頓，直接滑行到最終定位 */
+    }
+}
+
+@keyframes subtitleFadeIn {
+    0%, 70% {
+        opacity: 0;
+        transform: translateY(0px); /* 1. 因為大字動得很快，介紹詞只要等一下下 */
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0); /* 2. 順暢地銜接登場 */
+    }
+}
+
+/* ==========================================
+   💡 終點頁面的資源卡片美化樣式
+========================================== */
+   .resource-grid {
+    display: grid;
+    /* 每張卡片 320px，自動換行 */
+    grid-template-columns: repeat(auto-fill, 700px);
+    gap: 25px;
+    
+    /* 💡 關鍵修復 3：讓所有卡片在 1400px 的外殼裡「整體居中對齊」，視覺最平衡 */
+    justify-content: center; 
+    
+    text-align: left;
+    align-items: start; 
+    
+    /* 💡 調整了上方的留白，讓它跟置中的大標題距離看起來更舒服 */
+    padding-top: 5vh; 
+    padding-bottom: 60px;
+}
+
+.resource-card {
+    background-color: #ffffff;
+    color: #333333;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    
+    /* 👑 5. 徹底鎖死卡片寬度，配合上面的 grid 規則 */
+    width: 100%;
+    box-sizing: border-box;
+    
+    /* 強制換行防線 */
+    word-break: break-all;
+    overflow-wrap: break-word;
+}
+
+/* 💡 美化橫向滾動條（讓它看起來像蘋果系統的極簡滾動條） */
+.resource-grid::-webkit-scrollbar {
+    height: 8px;
+}
+.resource-grid::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+}
+.resource-grid::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.res-title {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+    color: #4564f1; /* 標題呼應你的主題藍色 */
+}
+
+.res-desc {
+    font-size: 15px;
+    color: #666666;
+    line-height: 1.5;
+    margin: 0 0 20px 0;
+    min-height: 45px;
+}
+
+/* 內建的折疊教學面板 */
+.res-details {
+    background: #f4f6f9;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 13px;
+    color: #444444;
+    margin-bottom: 20px;
+}
+
+.res-details summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #333333;
+    outline: none;
+}
+
+.res-tutorial {
+    margin-top: 10px;
+    border-top: 1px dashed #cccccc;
+    padding-top: 10px;
+    line-height: 1.6;
+}
+
+/* 前往網站的按鈕 */
+.res-btn {
+    display: block;
+    text-align: center;
+    background-color: #333333;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background 0.2s;
+    margin-top: auto; /* 確保按鈕永遠在卡片最底部對齊 */
+}
+
+.res-btn:hover {
+    background-color: #4564f1; /* 滑鼠移上去變主題藍 */
+}
+
+.res-tags-container {
+    display: flex;
+    flex-wrap: wrap; /* 👑 關鍵：標籤太多撞到右邊牆壁時，自動換到下一行 */
+    gap: 8px; /* 標籤與標籤之間的間距 */
+    margin-bottom: 12px; /* 和下方介紹文字保持呼吸空間 */
+}
+
+.res-tag {
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px; /* 經典的膠囊/藥丸形狀 */
+    color: white; /* 預設文字為白色 */
+    letter-spacing: 0.5px;
+}
+
+/* 👑 定義各個領域的專屬底色 */
+.tag-web {
+    background-color: #002aff; /* 熱情的珊瑚紅 */
+}
+
+.tag-app {
+    background-color: #55d6be; /* 熱情的珊瑚紅 */
+}
+
+.tag-product {
+    background-color: #4b88a2; /* 熱情的珊瑚紅 */
+}
+
+.tag-indoor {
+    background-color: #a79882; /* 熱情的珊瑚紅 */
+}
+
+.tag-building {
+    background-color: #bb0a21; /* 熱情的珊瑚紅 */
+}
+
+.tag-game {
+    background-color: #7a5cbb; /* 熱情的珊瑚紅 */
+}
+
+.tag-package {
+    background-color: #eb8a90; /* 熱情的珊瑚紅 */
+}
+
+.tag-draw {
+    background-color: #701824; /* 沉穩的實體綠 */
+}
+
+.tag-movement {
+    background-color: #16146e; /* 充滿靈感的黃色 */
+}
+
+.tag-character {
+    background-color: #252627; /* 熱情的珊瑚紅 */
+}
+
+.tag-business {
+    background-color: #f04880; /* 熱情的珊瑚紅 */
+}
+
+.tag-cloth {
+    background-color: #ad6f1e; /* 熱情的珊瑚紅 */
+}
+
+.tag-residence {
+    background-color: #41ca26; /* 熱情的珊瑚紅 */
+}
+
+.tag-default {
+    background-color: #a4b0be; /* 如果不屬於上面三種，就給個百搭的質感灰 */
+}

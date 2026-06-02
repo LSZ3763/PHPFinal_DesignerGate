@@ -1,0 +1,796 @@
+{
+    "uiux": {
+        "inspiration": [
+            {
+                "title": "Dribbble",
+                "url": "https://dribbble.com/",
+                "tags": ["網頁設計", "App設計"],
+                "description": "全球知名的設計師社群與作品發表平台，擁有極高質感的 UI/UX 介面、網頁動態特效與 App 互動設計概念。",
+                "tutorial": "💡 實用技巧：\n這裡是尋找微互動（Micro-interactions）與前衛排版趨勢的絕佳去處。雖然有些設計在真實開發上較難實現，但對於提升整體視覺美感與提案張力非常有幫助。"
+            },
+            {
+                "title": "Pinterest",
+                "url": "https://www.pinterest.com/",
+                "tags": ["網頁設計", "App設計"],
+                "description": "全球最大的視覺探索與靈感收集平台，採用瀑布流的形式，能讓你快速發掘並建立專屬的 Moodboard (情緒板)。",
+                "tutorial": "💡 搜尋神技：\n在構思網頁或 App 的整體視覺風格時，用它來搜集「UI Kit」、「Wireframe」或是特定的色彩計畫（Color Palette），利用強大的圖搜圖功能快速建立產品的視覺定調。"
+            },
+            {
+                "title": "Behance",
+                "url": "https://www.behance.net/",
+                "tags": ["網頁設計", "App設計"],
+                "description": "Adobe 旗下的全球最大創意作品展示平台，匯聚了世界各地頂尖設計師與工作室的完整專案與高質量 UI/UX 案例。",
+                "tutorial": "💡 實用技巧：\n搜尋「UI/UX」或「Web Design」，你能看到從 User Persona (使用者輪廓)、Wireframe 繪製到最終高保真原型的完整推演過程，是學習如何做 UI/UX 專案簡報與展示的最佳教科書。"
+            },
+            {
+                "title": "Dribbble",
+                "url": "https://dribbble.com/",
+                "tags": ["網頁設計", "App設計", "室内設計"],
+                "description": "全球頂尖 UI/UX 設計師分享介面與動態網頁作品的聖地。",
+                "tutorial": "💡 尋找技巧：\n在搜尋列輸入關鍵字如 'Dashboard'（儀表板）或 'Mobile UI'，可以快速精準地找到當下最流行的介面配色與排版趨勢。"
+            },
+            {
+                "title": "Designnokoto",
+                "url": "https://designnokoto.com/",
+                "tags": ["網頁設計"],
+                "description": "來自日本的高質感網頁設計靈感平台，專門收錄日本國內優秀的網站作品，風格細膩且極具東方排版美學。",
+                "tutorial": "💡 實用技巧：\n網站支援電腦版與手機版（PC / SP）一鍵切換預覽功能，非常適合需要同時參考響應式（RWD）設計與手機版版面佈局的設計師。"
+            },
+            {
+                "title": "Muuuuu.org",
+                "url": "https://muuuu.org/",
+                "tags": ["網頁設計"],
+                "description": "業界知名的日本網頁設計畫廊，嚴選視覺清晰、排版優秀且具備高水準 UI 介面的網站，是尋找日系極簡與創意風格的首選。",
+                "tutorial": "💡 搜尋技巧：\n它的分類標籤做得極度細緻！你可以直接利用上方的分類，透過「產業類別、設計風格、網站結構、主色調」來精準交叉篩選出你需要的網頁架構。"
+            },
+            {
+                "title": "One Page Love",
+                "url": "https://onepagelove.com/",
+                "tags": ["網頁設計"],
+                "description": "全球最大、專注於「一頁式網站 (One-Page Websites)」的設計靈感庫。展示了如何透過滾動敘事將資訊完美濃縮在單一頁面中。",
+                "tutorial": "💡 實戰應用：\n如果你正在幫新創公司設計 Landing Page（到達頁面）或是個人的作品集網站，這裡提供了最豐富的故事線佈局與滾動視差（Parallax Scrolling）動畫參考。"
+            },
+            {
+                "title": "Awwwards",
+                "url": "https://www.awwwards.com/",
+                "tags": ["網頁設計"],
+                "description": "全球最具權威的網頁設計指標獎項網站，匯集了世界各地最頂尖、最具實驗性與高技術含量的網頁前衛設計。",
+                "tutorial": "💡 趨勢觀察：\n除了看視覺設計，強烈建議留意每個得獎網站右側的「評分雷達圖」。你可以從中學習評審如何從「設計、可用性、創意、內容」四個維度來評估一個網站的好壞。"
+            },
+            {
+                "title": "Mobbin",
+                "url": "https://mobbin.com/",
+                "tags": ["App設計"],
+                "description": "世界上最龐大的 App 與 Web UI 介面截圖資料庫，完整收錄了數萬個真實上線產品的每一個操作流程與畫面。",
+                "tutorial": "💡 實戰應用：\n當你不知道「購物車結帳流程」或「註冊登入表單」該怎麼規劃最順暢時，直接在 Mobbin 搜尋該流程（User Flow），就能參考全球頂尖 App 的標準做法，大幅減少試錯成本。"
+            },
+            {
+                "title": "Bento Grids",
+                "url": "https://bentogrids.com/",
+                "tags": ["App設計"],
+                "description": "專注於收集「便當盒佈局 (Bento Box Layout)」的 UI 靈感平台。這種將資訊模組化成一個個圓角方塊的設計，是近年各大 UI 介面的主流趨勢。",
+                "tutorial": "💡 佈局技巧：\n便當盒佈局非常適合用於 App 的 Dashboard（儀表板）或首頁。觀察這些作品如何透過方塊的「大小比例」與「留白邊距」來引導使用者的視覺層級與重點。"
+            },
+            {
+                "title": "Pageflows",
+                "url": "https://pageflows.com/",
+                "tags": ["App設計"],
+                "description": "專門收錄並以「影片」形式紀錄真實產品使用者流程 (User Flows) 的學習平台。不用親自下載安裝，就能看懂各大 App 的互動細節。",
+                "tutorial": "💡 學習指南：\n靜態截圖往往看不出動畫轉場的邏輯，Pageflows 透過流暢的螢幕錄影，能讓你精準學習到那些微小的互動反饋（Micro-interactions）與畫面切換的節奏感。"
+            }
+        ],
+        "tutorial": [
+            {
+                "title": "UX Planet",
+                "url": "https://uxplanet.org/",
+                "tags": ["UI/UX設計", "視覺設計", "動態排版"],
+                "description": "Medium 上最著名的 UI/UX 觀念與大廠實務設計流程教學平台。",
+                "tutorial": "💡 閱讀建議：\n適合閱讀真實大廠的「設計研究案例(Case Studies)」,學習如何做使用者研究與 Wireframe 規劃。"
+            },
+            {
+                "title": "UX Movement",
+                "url": "https://uxmovement.com/",
+                "tags": ["網頁設計"],
+                "description": "專注於使用者體驗與網頁介面設計的優質文章網站，透過大量的「Good / Bad 對比案例」深入探討不同 UI 模式對使用者行為的影響。",
+                "tutorial": "💡 學習指南：\n網站內有非常多關於「表單設計 (Forms)」、「導覽列 (Navigation)」與「按鈕配置 (Buttons)」的深度心理學與易用性分析，是幫助你向客戶解釋「為什麼網頁要這樣設計比較好」的必讀指南。"
+            },
+            {
+                "title": "Figma",
+                "url": "https://www.youtube.com/@Figma",
+                "tags": ["網頁設計", "App設計"],
+                "description": "Figma 官方的 YouTube 頻道，提供最權威的軟體更新資訊、官方實戰教學、以及全球頂尖設計師的線上研討會紀錄。",
+                "tutorial": "💡 學習指南：\n新手一定要看他們的官方「Figma for Beginners」系列，能幫你建立最正確的 Auto Layout (自動佈局) 與 Component (組件) 管理觀念。"
+            },
+            {
+                "title": "Flux Academy",
+                "url": "https://www.youtube.com/@FluxAcademy",
+                "tags": ["網頁設計"],
+                "description": "專注於高階網頁設計與接案實戰的頂尖頻道。內容涵蓋網頁排版美學、Webflow 架站教學以及如何向客戶收取高額設計費的商業策略。",
+                "tutorial": "💡 實戰應用：\n如果你想成為獨立接案的網頁設計師，強烈推薦觀看他們拆解「高轉換率 Landing Page」的案例分析，以及 Webflow 無程式碼架站教學。"
+            },
+            {
+                "title": "Mizko",
+                "url": "https://www.youtube.com/@Mizko",
+                "tags": ["網頁設計", "App設計"],
+                "description": "由資深產品設計總監經營的實戰派 UX/UI 頻道，提供大量進階的 Figma 技巧、設計系統 (Design System) 建構以及設計師職涯規劃。",
+                "tutorial": "💡 實用技巧：\n進階設計師必看！他對於如何建立可擴展的「設計系統 (Design System)」與「Design Tokens」有非常清晰且符合業界標準的硬核教學。"
+            },
+            {
+                "title": "DesignCourse",
+                "url": "https://www.youtube.com/@DesignCourse",
+                "tags": ["網頁設計"],
+                "description": "Gary Simon 經營的超人氣網頁設計與前端開發頻道。以極具活力的節奏，教導 UI/UX 設計理念、CSS 動態特效與現代網頁開發實作。",
+                "tutorial": "💡 實用技巧：\n非常推薦他的「UI/UX 改稿 (Redesign)」單元。他會直接拿觀眾提交的糟糕網頁，一步步修改成專業級設計，從中能學到極為實用的排版與對比法則。"
+            },
+            {
+                "title": "Papaya 電腦教室",
+                "url": "https://www.youtube.com/@PapayaTeacher",
+                "tags": ["網頁設計"],
+                "description": "台灣最受歡迎的軟體教學頻道之一，提供極度清晰、步驟詳細的 Figma 等網頁設計軟體零基礎入門教學。",
+                "tutorial": "💡 學習指南：\n語速適中、步驟清晰的完美中文教學。如果你是完全沒碰過設計軟體的新手，直接跟著 Papaya 老師的 Figma 基礎教學實作，絕對能無痛入門。"
+            },
+            {
+                "title": "Malewicz",
+                "url": "https://www.youtube.com/@Malewicz",
+                "tags": ["App設計"],
+                "description": "引領「新擬物化 (Neumorphism)」與「玻璃擬物化 (Glassmorphism)」潮流的知名 UI 設計師。分享大量前衛的 App UI 趨勢與 Figma 高階視覺表現技巧。",
+                "tutorial": "💡 靈感發想：\n如果你想讓你的 App 介面看起來極具「未來感」與「高級感」，一定要看他教導如何利用陰影、漸層與模糊特效來製作次世代 UI 的實戰影片。"
+            },
+            {
+                "title": "AAPD - As A Product Designer",
+                "url": "https://www.youtube.com/@aapd",
+                "tags": ["App設計"],
+                "description": "台灣極具影響力的 UI/UX 產品設計社群頻道。內容聚焦於真實的職場經驗分享、產品經理(PM)與設計師的協作、以及高階 App 介面設計思維。",
+                "tutorial": "💡 職業指南：\n除了介面設計，這個頻道對於「如何通過 UI/UX 面試」、「Junior 到 Senior 的跨越心法」有非常深刻的在地化探討，是台灣產品設計師必追的知識庫。"
+            }
+        ],
+        "material": [
+            {
+                "title": "Figma Community",
+                "url": "https://www.figma.com/community",
+                "tags": ["UI/UX設計", "視覺設計", "動態排版"],
+                "description": "官方的開源社群，提供大量的免費 UI Kit、網頁組件與精美圖標。",
+                "tutorial": "💡 使用教學：\n登入 Figma 帳號後，點擊喜歡的素材並按下 [Open in Figma]，就能直接把整套組件複製到你自己的工作區修改！"
+            },
+            {
+                "title": "Google Fonts",
+                "url": "https://fonts.google.com/",
+                "tags": ["網頁設計"],
+                "description": "Google 官方提供的免費開源字體庫，支援網頁即時預覽，是網頁設計與開發最常使用的基礎字體資源。",
+                "tutorial": "💡 效能指南：\n在網站引入字體時，建議只勾選網頁實際會用到的字重（如 Regular, Bold），避免載入整包字體拖慢網頁載入速度。"
+            },
+            {
+                "title": "DaFont",
+                "url": "https://www.dafont.com/",
+                "tags": ["網頁設計"],
+                "description": "老牌且資源最豐富的英文字體寶庫，涵蓋手寫、科幻、復古等極端風格，適合用於網頁的主視覺標題設計。",
+                "tutorial": "💡 避坑指南：\n這裡的字體大多為「個人使用免費 (Free for personal use)」，若要用於商業網頁專案，務必確認授權或聯繫作者購買商用版權。"
+            },
+            {
+                "title": "Figma",
+                "url": "https://www.figma.com/",
+                "tags": ["網頁設計"],
+                "description": "目前業界最主流的雲端 UI/UX 設計與協作工具，支援多人即時編輯、製作互動原型以及與前端開發者順暢交接。",
+                "tutorial": "💡 實用技巧：\n強烈建議新手優先學會 Auto Layout (自動佈局) 功能，它能讓你的網頁設計稿像真實寫 Code 一樣自動適應不同螢幕尺寸。"
+            },
+            {
+                "title": "FontSpace",
+                "url": "https://www.fontspace.com/",
+                "tags": ["網頁設計"],
+                "description": "擁有超過十萬款設計師上傳的免費字體，介面乾淨無廣告，並提供極為便利的自訂文字即時預覽功能。",
+                "tutorial": "💡 授權注意：\n下載前請務必勾選搜尋列旁邊的「Commercial-use (商用授權)」標籤，確保下載的字體可合法用於企業或商業網頁中。"
+            },
+            {
+                "title": "UI8",
+                "url": "https://ui8.net/",
+                "tags": ["App設計"],
+                "description": "全球頂級的 UI 介面資源商城，提供極高品質的 App 設計模板、線框圖套件、3D 插畫與圖標庫。",
+                "tutorial": "💡 學習指南：\n即使不付費購買，也能透過瀏覽他們展示的高畫質預覽圖，學習目前最頂尖的 App 介面排版、色彩層次與最新 UI 視覺趨勢。"
+            }
+        ]
+    },
+    "physical": {
+        "inspiration": [
+            {
+                "title": "Behance",
+                "url": "https://www.behance.net/",
+                "tags": ["產品設計", "家具設計", "室内設計", "建築設計", "服裝設計"],
+                "description": "Adobe 旗下的全球最大創意作品展示平台，匯聚了世界各地頂尖設計師與工作室的完整專案與高質量作品集。",
+                "tutorial": "💡 實用技巧：\n這裡不僅是平面與數位設計的殿堂，更蘊含大量工業產品、室內空間與建築概念的 3D 渲染圖及材質提案，是學習頂尖立體建模與空間展演排版的絕佳去處。"
+            },
+            {
+                "title": "Pexels",
+                "url": "https://www.pexels.com/",
+                "tags": ["產品設計", "家具設計", "室内設計", "建築設計", "服裝設計"],
+                "description": "全球知名的 CC0 (公眾領域貢獻宣告) 免費圖庫，提供極高品質的攝影照片與短影片素材，可合法自由用於任何商業專案。",
+                "tutorial": "💡 實戰應用：\n在進行建築渲染或產品合成提案時，常需要大量的真實環境光影、室內情境圖或人物比例尺，Pexels 的高畫質攝影圖能讓你的 3D 設計圖看起來更加寫實逼真。"
+            },
+            {
+                "title": "Pinterest",
+                "url": "https://www.pinterest.com/",
+                "tags": ["產品設計", "家具設計", "室内設計", "建築設計", "服裝設計"],
+                "description": "全球最大的視覺探索與靈感收集平台，採用瀑布流的形式，能讓你快速發掘並建立專屬的 Moodboard (情緒板)。",
+                "tutorial": "💡 搜尋神技：\n在進行實物與空間設計發想時，強烈建議用它來搜集「材質拼貼 (Material Board)」、「室內軟裝」與「服裝剪裁細節」，其強大的以圖搜圖功能能幫你快速找到相近質感的設計參考。"
+            },
+            {
+                "title": "Behance (Industrial Design)",
+                "url": "https://www.behance.net/galleries/industrial",
+                "tags": ["UI/UX設計", "視覺設計", "動態排版"],
+                "description": "Adobe 旗下的官方工業設計與實物產品概念展示區。",
+                "tutorial": "💡 觀察重點：\n這裡的作品通常會展示從最初的「手繪草圖」、「3D 建模過程」到「最終渲染與打樣」，是學習產品開發邏輯最好的地方。"
+            },
+            {
+                "title": "Dribbble",
+                "url": "https://dribbble.com/",
+                "tags": ["產品設計"],
+                "description": "全球知名的設計師社群與作品發表平台，匯集了大量高質感的產品設計、工業設計與 3D 渲染概念圖。",
+                "tutorial": "💡 搜尋技巧：\n利用 'Product Design' 或 'Industrial Design' 關鍵字，可以找到許多前衛的實體產品概念與高質感的 3D 建模展示，非常適合尋找產品外觀與材質搭配的靈感。"
+            },
+            {
+                "title": "Dezeen",
+                "url": "https://www.dezeen.com/",
+                "tags": ["家具設計", "建築設計"],
+                "description": "全球最具影響力的建築與設計雜誌網站之一，每日更新最前沿的建築專案、創新家具設計與室內空間案例。",
+                "tutorial": "💡 趨勢觀察：\n除了看作品，強烈建議關注他們的 'Lookbooks' 單元，裡面會按主題（如：極簡主義客廳、木質家具）統整精彩案例，是獲取空間與物件搭配靈感的絕佳來源。"
+            },
+            {
+                "title": "ArchDaily",
+                "url": "https://www.archdaily.com/",
+                "tags": ["室内設計", "建築設計"],
+                "description": "世界上瀏覽量最大的建築權威網站，收錄全球各地最新的建築項目、室內設計案，並提供詳細的平面圖與剖面圖。",
+                "tutorial": "💡 實戰應用：\n在瀏覽專案時，務必點擊圖片庫查看最後面的「圖紙 (Drawings)」。這些平立剖面圖與構造細節，是建築與室內設計學生及從業人員最寶貴的學習資源。"
+            },
+            {
+                "title": "WGSN",
+                "url": "https://www.wgsn.com/",
+                "tags": ["服裝設計"],
+                "description": "全球頂尖的流行趨勢預測機構，提供權威的服裝色彩、布料材質、剪裁輪廓以及消費者行為分析報告。",
+                "tutorial": "💡 資源獲取：\nWGSN 屬於付費訂閱制的商業智庫，但他們官網的 'Insights' (洞察) 專區與官方 Podcast 會免費釋出許多宏觀的趨勢預測，對於服裝企劃與品牌定位非常有幫助。"
+            },
+            {
+                "title": "Vogue Runway",
+                "url": "https://www.vogue.com/fashion-shows",
+                "tags": ["服裝設計"],
+                "description": "權威時尚雜誌 Vogue 旗下的秀場圖庫，零時差收錄全球四大時裝週的所有品牌走秀照片與細節特寫。",
+                "tutorial": "💡 實用技巧：\n善用 'Details'（細節）與 'Beauty'（妝髮）分類。服裝設計師不僅能看整體輪廓，更能近距離放大研究布料紋理、精緻縫線與配件搭配。"
+            },
+            {
+                "title": "Tagwalk",
+                "url": "https://www.tag-walk.com/",
+                "tags": ["服裝設計"],
+                "description": "被譽為「時尚界的 Google 搜尋引擎」，透過精準的標籤系統，讓使用者能以顏色、布料、風格或單品來搜尋秀場服裝。",
+                "tutorial": "💡 搜尋神技：\n做 Moodboard (情緒板) 的絕對利器！你可以直接搜尋 '紅色 + 天鵝絨 + 晚禮服' 這種複合條件，系統會瞬間篩選出所有符合條件的最新秀場圖，大幅節省找圖時間。"
+            }
+        ],
+        "tutorial": [
+            {
+                "title": "Product Design Online",
+                "url": "https://www.youtube.com/@ProductDesignOnline",
+                "tags": ["UI/UX設計", "視覺設計", "動態排版"],
+                "description": "最系統化的 Fusion 360 與實物產品建模 YouTube 免費教學頻道。",
+                "tutorial": "💡 推薦課程：\n跟著他的 'Learn Fusion 360 in 30 Days' 系列影片，每天一部，能最快打好實物建模與製圖的基礎。"
+            },
+            {
+                "title": "Design Theory",
+                "url": "https://www.youtube.com/@DesignTheory",
+                "tags": ["產品設計"],
+                "description": "由資深工業設計師經營的知識型頻道，深入探討產品設計背後的心理學、美學歷史以及經典工業產品的成功法則。",
+                "tutorial": "💡 學習指南：\n非常推薦觀看他分析「Apple 設計語言演進」或「Braun 經典設計」的系列影片，能大幅提升你對產品輪廓、材質與比例的敏銳度。"
+            },
+            {
+                "title": "Design Plus Morna",
+                "url": "https://www.youtube.com/@DesignPlusMorna",
+                "tags": ["產品設計"],
+                "description": "專業工業設計師分享的實戰頻道，內容涵蓋設計師的工作日常、手繪草圖技巧、3D 渲染教學以及作品集（Portfolio）的準備心法。",
+                "tutorial": "💡 實用技巧：\n如果你正在準備產品設計的求職或升學，務必參考她關於「如何排版工業設計作品集」的分析，能幫你避開許多新手常見的展示盲點。"
+            },
+            {
+                "title": "The Wood Whisperer",
+                "url": "https://www.youtube.com/@TheWoodWhisperer",
+                "tags": ["家具設計"],
+                "description": "YouTube 上最經典、最具權威性的木工教學頻道之一，詳細展示了從原木處理、榫卯結構到最終塗裝的傳統與現代木工技法。",
+                "tutorial": "💡 實戰應用：\n身為家具設計師，了解材料的物理特性與加工限制非常重要。透過觀看他的實作過程，你可以學會在設計圖面上畫出符合真實力學與製作邏輯的家具結構。"
+            },
+            {
+                "title": "Bourbon Moth Woodworking",
+                "url": "https://www.youtube.com/@BourbonMoth",
+                "tags": ["家具設計"],
+                "description": "充滿美式幽默的高階實木家具製作頻道。除了精湛的木工手藝，還會分享如何將冰冷的木材打造成極具溫度與設計感的現代家具。",
+                "tutorial": "💡 靈感發想：\n他的影片節奏輕快、極具娛樂性。特別推薦觀看他如何將複合媒材（如環氧樹脂、金屬件）與木材結合的創新設計提案。"
+            },
+            {
+                "title": "Product Design Online",
+                "url": "https://www.youtube.com/@ProductDesignOnline",
+                "tags": ["家具設計"],
+                "description": "YouTube 上公認最強的 Autodesk Fusion 360 軟體教學頻道，提供從零基礎入門到高階曲面建模的完整系統課程。",
+                "tutorial": "💡 學習指南：\n雖然名稱是產品設計，但 Fusion 360 是目前製作「家具 3D 建模」與「CNC 加工路徑」的首選軟體。跟著他的「Learn Fusion 360 in 30 Days」播放清單做，保證能光速上手。"
+            },
+            {
+                "title": "Searchome (設計家)",
+                "url": "https://www.youtube.com/@searchome",
+                "tags": ["室内設計"],
+                "description": "台灣最大的室內設計媒體影音平台，大量開箱台灣本地的高端裝潢案例、老屋翻新企劃以及設計師的空間格局破解心法。",
+                "tutorial": "💡 實用技巧：\n這是在地化設計的寶庫。當你需要了解台灣常見的坪數限制（如 20 坪小宅）、風水考量或是系統櫃收納設計時，這裡是尋找實境參考與靈感的最佳來源。"
+            },
+            {
+                "title": "MasterSketchUp",
+                "url": "https://www.youtube.com/@MasterSketchup",
+                "tags": ["室内設計"],
+                "description": "專精於 SketchUp 軟體的教學頻道，特別針對室內空間建模、家具繪製以及 Layout 施工圖的匯出技巧有極其詳盡的解說。",
+                "tutorial": "💡 軟體技巧：\n強烈建議學習他教導的「群組 (Groups) 與元件 (Components) 分層管理邏輯」，這能讓你的室內設計 3D 模型檔案保持乾淨輕量，後續修改也會快上十倍。"
+            },
+            {
+                "title": "Darch Projects",
+                "url": "https://www.youtube.com/@darchprojects",
+                "tags": ["建築設計"],
+                "description": "專注於建築圖面表達與視覺化（Architectural Visualization）的頻道，提供大量實用的 Photoshop 建築平面圖上色與渲染圖後製技巧。",
+                "tutorial": "💡 實戰應用：\n如果你覺得你的建築平立面圖看起來很死板，一定要看他如何利用 PS 疊加材質紋理、光影與環境樹木，讓設計圖瞬間變成藝術等級的展示圖。"
+            },
+            {
+                "title": "Show It Better",
+                "url": "https://www.youtube.com/@ShowItBetter",
+                "tags": ["建築設計"],
+                "description": "全球最頂尖的建築表現法（Presentation）教學頻道，專教設計師如何製作極具美感的概念分析圖（Diagrams）與等角透視圖。",
+                "tutorial": "💡 學習指南：\n建築系學生與從業人員必看！他們教的 Illustrator 與 Photoshop 拆解圖（Exploded View）技法，能幫助你在提案時把複雜的空間邏輯清晰地解釋給客戶聽。"
+            },
+            {
+                "title": "30X40 Design Workshop",
+                "url": "https://www.youtube.com/@30x40",
+                "tags": ["建築設計"],
+                "description": "由專業執業建築師 Eric Reinholdt 經營，無私分享建築工作室的運營日常、設計發想流程、圖紙繪製規範以及極具質感的實體模型製作。",
+                "tutorial": "💡 職業指南：\n除了軟體教學，他分享的「建築師隨身裝備」、「如何向客戶報價」以及「手作建築模型工具」等經驗談，是難得能窺見真實建築師職涯的優質內容。"
+            },
+            {
+                "title": "The Local Project",
+                "url": "https://www.youtube.com/@TheLocalProject",
+                "tags": ["建築設計"],
+                "description": "擁有電影級運鏡的高質感建築與室內設計導覽頻道，專注於展現澳洲與紐西蘭地區將自然環境與現代空間完美融合的頂級豪宅與建築案。",
+                "tutorial": "💡 趨勢觀察：\n雖然是介紹影片而非軟體教學，但其精準的攝影構圖、對建材紋理的特寫，能極大地培養設計師對「空間光影」與「高級感材質搭配」的敏銳審美。"
+            },
+            {
+                "title": "Balkan Architect",
+                "url": "https://www.youtube.com/@BalkanArchitect",
+                "tags": ["建築設計"],
+                "description": "業界最知名的 Revit（BIM 建築資訊模型）軟體教學頻道，將複雜的參數化建模、外觀帷幕牆設計與出圖流程拆解得極其易懂。",
+                "tutorial": "💡 學習指南：\n如果是剛接觸 BIM 系統的新手，直接搜尋他頻道裡的「Revit for Beginners」系列；若是進階使用者，他關於族群（Families）自定義與複雜屋頂建構的教學絕對能解決你的實戰痛點。"
+            },
+            {
+                "title": "Vogue Taiwan",
+                "url": "https://www.youtube.com/@VogueTaiwan",
+                "tags": ["服裝設計"],
+                "description": "全球頂級時尚雜誌 Vogue 的台灣官方頻道，除了名人專訪，更提供零時差的時裝週深度解析、服裝趨勢探討與設計師品牌介紹。",
+                "tutorial": "💡 靈感發想：\n對於服裝設計師來說，關注他們對每一季「流行色彩」、「布料趨勢」與「剪裁輪廓」的盤點影片，是掌握市場流行脈動與構思下一季服裝企劃的重要參考。"
+            },
+            {
+                "title": "Zoe Hong",
+                "url": "https://www.youtube.com/@zoehong",
+                "tags": ["服裝設計"],
+                "description": "由服裝設計系大學教授 Zoe Hong 經營的硬核教育頻道。內容涵蓋服裝畫（Fashion Illustration）教學、布料紡織科學、打版邏輯與產業求職指南。",
+                "tutorial": "💡 實戰應用：\n這是一個名副其實的「免費服裝設計學院」。強烈推薦她的「服裝畫技法」與「如何建立服裝作品集」系列，能幫助你把腦中的設計清晰且專業地呈現在紙上與面試官前。"
+            }
+        ],
+        "material": [
+            {
+                "title": "Poly Haven",
+                "url": "https://polyhaven.com/",
+                "tags": ["UI/UX設計", "視覺設計", "動態排版"],
+                "description": "完全免費、免版稅的高畫質 3D 材質貼圖與環境光源 (HDRI)。",
+                "tutorial": "💡 使用教學：\n1. 點擊上方的 Textures 進入材質庫。\n2. 右上角選擇所需的解析度（一般練習 2K 就夠）。\n3. 下載 ZIP 包後解壓縮，即可直接將貼圖匯入 KeyShot 或 Blender 使用。"
+            },
+            {
+                "title": "Pacdora",
+                "url": "https://www.pacdora.com/",
+                "tags": ["產品", "包裝設計", "3D模型"],
+                "description": "強大的線上 3D 產品與包裝設計工具，內建海量刀模圖與可自訂材質的立體 Mockup，讓實物提案更具說服力。",
+                "tutorial": "💡 實用技巧：\n可以直接在線上調整材質厚度、光澤與光源角度，甚至能一鍵匯出包含展開圖與 3D 旋轉展示的影片，非常適合用來跟客戶提案。"
+            },
+            {
+                "title": "3D Warehouse",
+                "url": "https://3dwarehouse.sketchup.com/",
+                "tags": ["家具設計", "室内設計", "SketchUp"],
+                "description": "SketchUp 官方的全球最大 3D 模型庫，擁有海量真實家具品牌、室內裝飾與建築構件的模型檔案。",
+                "tutorial": "💡 效能指南：\n下載模型前務必留意「多邊形數量 (Polygons)」與「檔案大小 (File Size)」，過於精細的模型放入大場景中容易導致軟體卡頓或渲染崩潰。"
+            },
+            {
+                "title": "ArchiUp",
+                "url": "https://archiup.com/",
+                "tags": ["室内設計", "建築設計", "BIM模型"],
+                "description": "專為室內與建築設計師打造的免費 3D 模型與 BIM 資源網，提供大量高品質的真實品牌家具、建材與燈具模型。",
+                "tutorial": "💡 實戰應用：\n網站內的模型大多附帶詳細的真實產品規格與原廠連結，不僅能用於 3D 渲染，更能直接放入施工圖與採購清單中。"
+            },
+            {
+                "title": "BIMobject",
+                "url": "https://www.bimobject.com/",
+                "tags": ["建築設計", "BIM", "建材庫"],
+                "description": "全球領先的 BIM (建築資訊模型) 數位建材庫，涵蓋各國真實製造商的建材、門窗與衛浴設備數據模型。",
+                "tutorial": "💡 專業應用：\n支援 Revit, ArchiCAD, SketchUp 等多種主流建築軟體格式，模型內含精確的物理屬性與能耗數據，是專業建築專案不可或缺的利器。"
+            },
+            {
+                "title": "SHOWstudio",
+                "url": "https://www.showstudio.com/",
+                "tags": ["服裝設計", "時尚前衛", "影像藝術"],
+                "description": "由時尚攝影大師 Nick Knight 創立的頂尖時尚影像平台，提供最具實驗性、前衛的服裝設計展演與時尚對話紀錄。",
+                "tutorial": "💡 靈感發想：\n這裡不提供實體版型，而是專注於「服裝如何透過動態與光影呈現」。非常適合服裝設計師用來尋找畢製展演或概念企劃的極致靈感。"
+            },
+            {
+                "title": "Patternbank",
+                "url": "https://patternbank.com/",
+                "tags": ["服裝設計", "印花圖案", "紡織布花"],
+                "description": "全球最大的線上印花設計與紡織圖案授權平台，匯集了當下最流行的服裝印花、印染與無縫拼接圖紋趨勢。",
+                "tutorial": "💡 趨勢觀察：\n除了購買圖案，他們定期發布的「趨勢報告 (Trend Reports)」是服裝與布料設計師掌握下一季流行色彩與印花走向的權威指標。"
+            }
+        ]
+    },
+    "visual": {
+        "inspiration": [
+            {
+                "title": "Pinterest",
+                "url": "https://www.pinterest.com/",
+                "tags": ["UI/UX設計", "視覺設計", "動態排版"],
+                "description": "海報排版、字體設計、平面視覺配色必備的靈感大資料庫。",
+                "tutorial": "💡 神奇技巧：\n利用它的演算法,當你點擊一張好看的海報後,直接往下滑,系統會自動幫你延伸出成千上萬張同風格、同色系的作品。"
+            },
+            {
+                "title": "Game UI Database",
+                "url": "https://gameuidatabase.com/",
+                "tags": ["游戲設計", "UI/UX", "介面參考"],
+                "description": "專為遊戲設計師打造的 UI 介面資料庫，收錄大量市面知名大作的選單、HUD、背包與設定畫面截圖。",
+                "tutorial": "💡 實用技巧：\n可以透過左側的強大濾鏡（如：奇幻風格、科幻風格、手把按鍵配置）精準篩選，是設計遊戲介面佈局時的最強參考神站。"
+            },
+            {
+                "title": "itch.io",
+                "url": "https://itch.io/",
+                "tags": ["游戲設計", "獨立遊戲", "遊戲資產"],
+                "description": "全球最大的獨立遊戲平台，除了能發布遊戲，其「Game Assets」專區擁有海量且極具特色的獨立開發者美術與音效素材。",
+                "tutorial": "💡 尋寶指南：\n許多獨立藝術家會在這裡釋出以「Name Your Own Price (自由定價)」或完全免費的像素包與 UI 元素，非常適合 Indie Game 開發者尋寶。"
+            },
+            {
+                "title": "Game UI Database",
+                "url": "https://gameuidatabase.com/",
+                "tags": ["游戲設計", "UI/UX", "介面參考"],
+                "description": "專為遊戲設計師打造的 UI 介面資料庫，收錄大量市面知名大作的選單、HUD、背包與設定畫面截圖。",
+                "tutorial": "💡 實用技巧：\n可以透過左側的強大濾鏡（如：奇幻風格、科幻風格、手把按鍵配置）精準篩選，是設計遊戲介面佈局時的最強參考神站。"
+            },
+            {
+                "title": "itch.io",
+                "url": "https://itch.io/",
+                "tags": ["游戲設計", "獨立遊戲", "遊戲資產"],
+                "description": "全球最大的獨立遊戲平台，除了能發布遊戲，其「Game Assets」專區擁有海量且極具特色的獨立開發者美術與音效素材。",
+                "tutorial": "💡 尋寶指南：\n許多獨立藝術家會在這裡釋出以「Name Your Own Price (自由定價)」或完全免費的像素包與 UI 元素，非常適合 Indie Game 開發者尋寶。"
+            },
+            {
+                "title": "Magnific AI",
+                "url": "https://magnific.ai/",
+                "tags": ["動態設計", "AI放大", "畫質提升"],
+                "description": "目前市面上最強大的 AI 影像無損放大與細節增強工具，能將模糊的素材或算圖結果重新生成出極度精細的紋理。",
+                "tutorial": "💡 實戰應用：\n在動態設計中，常遇到客戶提供的素材解析度不足，或是做為背景的圖片不夠銳利，利用此工具可以瞬間拉升至 4K 畫質，直接拯救專案。"
+            },
+            {
+                "title": "Unsplash",
+                "url": "https://unsplash.com/",
+                "tags": ["動態設計", "免費圖庫", "高畫質攝影"],
+                "description": "全球最高品質的 CC0 商業級免費攝影圖庫，照片具備極佳的光影質感、景深與大師級構圖。",
+                "tutorial": "💡 動態應用：\n動態設計師常需要高質感的真實紋理、無邊際天空或自然景觀作為 Matte Painting (數位繪景) 或合成特效的底圖，這裡是尋找高品質素材的首選。"
+            },
+            {
+                "title": "Behance",
+                "url": "https://www.behance.net/",
+                "tags": ["游戲設計", "企業識別設計", "包裝設計", "插畫設計", "動態設計", "角色設計"],
+                "description": "Adobe 旗下的全球最大創意作品展示平台，匯聚了世界各地頂尖設計師與工作室的完整專案與高質量作品集。",
+                "tutorial": "💡 實用技巧：\n這裡的作品通常包含完整的「設計過程」與「概念推演」，而不僅僅是單張成圖。非常適合用來學習其他設計師是如何從零到一構思、排版並向客戶提案一整個大型專案。"
+            },
+            {
+                "title": "Pinterest",
+                "url": "https://www.pinterest.com/",
+                "tags": ["游戲設計", "企業識別設計", "包裝設計", "插畫設計", "動態設計", "角色設計"],
+                "description": "全球最大的視覺探索與靈感收集平台，採用瀑布流的形式，能讓你快速發掘並建立專屬的 Moodboard (情緒板)。",
+                "tutorial": "💡 搜尋神技：\n它的「以圖搜圖」功能極度強大！當你看到一張喜歡的圖片，點擊圖片上的放大鏡圖示，系統就會自動幫你找出成千上萬張構圖、色彩或風格相近的參考圖，絕對是找靈感的最強利器。"
+            },
+            {
+                "title": "Pexels",
+                "url": "https://www.pexels.com/",
+                "tags": ["游戲設計", "企業識別設計", "包裝設計", "插畫設計", "動態設計", "角色設計"],
+                "description": "全球知名的 CC0 (公眾領域貢獻宣告) 免費圖庫，提供極高品質的攝影照片與短影片素材，可合法自由用於任何商業專案。",
+                "tutorial": "💡 實戰應用：\n除了找靜態高畫質圖片作為合成底圖，他們提供的「免費影片素材 (Videos)」也非常適合動態設計師與遊戲開發者，拿來製作轉場背景、環境特效或是介面動態展示。"
+            }
+        ],
+        "tutorial": [
+            {
+                "title": "Phlearn",
+                "url": "https://phlearn.com/",
+                "tags": ["UI/UX設計", "視覺設計", "動態排版"],
+                "description": "專業的 Photoshop 圖像合成、調色與視覺平面設計教學網。",
+                "tutorial": "💡 學習指南：\n網站有專門的 Free Tutorials 區塊，裡面的去背、光影合成技巧是全網最細緻、最正統的。"
+            },
+            {
+                "title": "桜井政博のゲーム作るには",
+                "url": "https://www.youtube.com/@sora_sakurai_jp",
+                "tags": ["游戲設計"],
+                "description": "《星之卡比》與《大亂鬥》之父櫻井政博開設的遊戲設計頻道，濃縮了他數十年的開發經驗，深入淺出地講解遊戲核心樂趣、UI/UX 與開發秘辛。",
+                "tutorial": "💡 必看指南：\n影片時間短但含金量極高。對於想了解「什麼是好玩的遊戲」以及「遊戲企劃如何發想」的設計師來說，這裡的每一支影片都是無價之寶。"
+            },
+            {
+                "title": "Game Maker's Toolkit (GMTK)",
+                "url": "https://www.youtube.com/@GMTK",
+                "tags": ["游戲設計"],
+                "description": "全球最知名的遊戲設計分析頻道，透過拆解各大經典遊戲（如薩爾達、瑪利歐），探討關卡設計、操作回饋與機制創新。",
+                "tutorial": "💡 學習指南：\n非常推薦觀看他的「Boss Keys（薩爾達迷宮分析）」系列，以及每年舉辦的 GMTK Game Jam 賽後分析，能獲得極大的機制與關卡設計靈感。"
+            },
+            {
+                "title": "The Futur",
+                "url": "https://www.youtube.com/@thefutur",
+                "tags": ["企業識別設計"],
+                "description": "由頂尖設計師 Chris Do 創立的商業設計頻道，不僅教你品牌識別設計（Branding），更教你如何與客戶溝通、提案與報價。",
+                "tutorial": "💡 實戰應用：\n除了視覺設計，強烈建議觀看他們教導「如何把設計賣出好價錢」以及「品牌策略工作坊 (Brand Strategy)」的實境影片，能大幅提升你的商業思維。"
+            },
+            {
+                "title": "Satori Graphics",
+                "url": "https://www.youtube.com/@SatoriGraphics",
+                "tags": ["企業識別設計"],
+                "description": "專注於平面設計與品牌識別的頂級教學頻道，提供大量 Illustrator 高階技巧、Logo 設計原則與字體排版教學。",
+                "tutorial": "💡 實用技巧：\n他們的「設計常見錯誤（Design Mistakes）」系列非常實用，可以幫助新手快速建立審美，並避開排版與字體搭配上的地雷。"
+            },
+            {
+                "title": "The Dieline",
+                "url": "https://thedieline.com/",
+                "tags": ["包裝設計"],
+                "description": "全球最具權威的包裝設計資訊與評鑑網站，展示了世界各地最前衛、具永續性與高質感的品牌包裝設計案例。",
+                "tutorial": "💡 靈感發想：\n非常適合在尋求包裝結構創新或特殊材質運用時來這裡找靈感，他們的年度包裝設計獎 (Dieline Awards) 更是必看的趨勢指標。"
+            },
+            {
+                "title": "Elena Baryshkina",
+                "url": "https://www.youtube.com/@ElenaBaryshkina",
+                "tags": ["包裝設計"],
+                "description": "專業的俄羅斯平面與包裝設計師頻道，分享從草圖發想、Illustrator 繪製刀模到 3D 渲染包裝效果的完整工作流程。",
+                "tutorial": "💡 學習指南：\n可以清楚看到設計師如何將平面的圖案完美轉換到立體包裝上，對於想了解包裝實務製作流程與 3D 提案技巧的人非常有幫助。"
+            },
+            {
+                "title": "空罐王",
+                "url": "https://www.youtube.com/c/空罐王",
+                "tags": ["插畫設計"],
+                "description": "台灣知名的電繪教學頻道，以幽默詼諧的方式講解人體透視、骨架抓法、光影上色等實用電繪技巧，並有詳細的畫作修改單元。",
+                "tutorial": "💡 實用技巧：\n他的「改圖教學」系列含金量極高！透過觀看他如何點出新手常犯的結構錯誤並加以修正，能讓自己的畫技與觀察力突飛猛進。"
+            },
+            {
+                "title": "啾拉妮",
+                "url": "https://www.youtube.com/results?search_query=啾拉妮",
+                "tags": ["插畫設計"],
+                "description": "優質的電繪與插畫教學頻道，提供清晰的繪圖過程分享、上色邏輯解析與畫風培養技巧。",
+                "tutorial": "💡 學習指南：\n適合想要精進人物繪製細節與色彩搭配的創作者。透過觀看繪圖過程的縮時與講解，能學習到如何運用筆刷堆疊出細膩的層次感。"
+            },
+            {
+                "title": "Papaya 電腦教室",
+                "url": "https://www.youtube.com/@PapayaTeacher",
+                "tags": ["插畫設計"],
+                "description": "台灣最受歡迎的軟體教學頻道之一，提供極度清晰、步驟詳細的 Photoshop、Illustrator 與各式設計軟體的零基礎入門教學。",
+                "tutorial": "💡 學習指南：\n如果你是剛接觸數位插畫或設計軟體的新手，直接跟著 Papaya 老師的教學影片一步一步做，絕對能無痛上手各種強大工具。"
+            },
+            {
+                "title": "Ben Marriott",
+                "url": "https://www.youtube.com/@BenMarriott",
+                "tags": ["動態設計"],
+                "description": "全球知名的 After Effects 動態設計教學頻道，專攻高品質的 2D 向量動畫、轉場特效與材質質感提升技巧。",
+                "tutorial": "💡 實戰應用：\n他的影片節奏極快且不廢話。強烈推薦學習他如何利用「調整速度曲線 (Graph Editor)」與「添加材質紋理 (Textures)」讓死板的動畫瞬間充滿靈魂。"
+            },
+            {
+                "title": "Jake In Motion",
+                "url": "https://www.youtube.com/@JakeInMotion",
+                "tags": ["動態設計"],
+                "description": "深入淺出的 After Effects 權威級教學頻道。他的「Effects of After Effects」系列把 AE 內建的所有特效都鉅細靡遺地講解了一遍。",
+                "tutorial": "💡 學習指南：\n當你對 AE 的某個內建特效（如 Displacement Map 或 Fractal Noise）一知半解時，把他的頻道當作動態設計的視覺化字典來查閱準沒錯。"
+            },
+            {
+                "title": "Marc Brunet",
+                "url": "https://www.youtube.com/@bluefley00",
+                "tags": ["角色設計"],
+                "description": "前暴雪娛樂的資深 3D/2D 角色藝術家，提供系統化的人體解剖學、色彩理論與遊戲角色設計教學。",
+                "tutorial": "💡 實用技巧：\n他獨創的「每日練習菜單」以及不同階段（如 1年、3年）的進步指南非常適合自學者，能幫你建立扎實的角色繪製與立體感基本功。"
+            },
+            {
+                "title": "Proko",
+                "url": "https://www.youtube.com/@ProkoTV",
+                "tags": ["角色設計"],
+                "description": "全球最高品質的美術解剖學與基礎素描教學頻道，以生動幽默的方式結合 3D 模型，精準剖析人體肌肉與骨骼結構。",
+                "tutorial": "💡 學習指南：\n角色設計的基石在於透視與人體解剖。強烈建議把他們的人體解剖（Anatomy）系列當作教科書反覆觀看，對畫出有說服力的角色幫助極大。"
+            },
+            {
+                "title": "BaM Animation",
+                "url": "https://www.youtube.com/@BaMAnimation",
+                "tags": ["角色設計"],
+                "description": "由兩位曾在迪士尼與華納兄弟工作的專業動畫師經營，專門探討角色設計的剪影、表情張力與視覺層次。",
+                "tutorial": "💡 實戰應用：\n如果你覺得自己設計的角色「沒有特色」或「看起來很死板」，一定要看他們關於「形狀語言 (Shape Language)」與「角色動態線 (Line of Action)」的解說。"
+            }
+        ],
+        "material": [
+            {
+                "title": "Freesound",
+                "url": "https://freesound.org/",
+                "tags": ["遊戲設計", "動態設計", "環境音"],
+                "description": "全球最大的開放源碼聲音資料庫，不管是爆炸聲、腳步聲還是技能魔法音效，在這裡都找得到原音。",
+                "tutorial": "💡 搜尋技巧：\n建議使用英文關鍵字（如 'explosion', 'footstep'）進行搜尋，並善用右側的波形與時長篩選器快速找到目標。"
+            },
+            {
+                "title": "Motion Array",
+                "url": "https://motionarray.com/",
+                "tags": ["遊戲設計", "動態設計", "預告片素材"],
+                "description": "頂級的影視動態特效、片頭模板與音效庫，非常適合用來製作遊戲宣傳片或介面動態靈感。",
+                "tutorial": "💡 實用技巧：\n雖然部分進階素材需要付費，但其免費專區釋出的轉場特效與環境音效品質極高，很適合拿來提升遊戲預告片的質感。"
+            },
+            {
+                "title": "ActionVFX",
+                "url": "https://www.actionvfx.com/",
+                "tags": ["遊戲設計", "動態設計", "特效素材"],
+                "description": "專為高品質大作打造的影視級視覺特效素材庫，包含真實的爆炸、火焰、煙霧等高畫質透明通道影片。",
+                "tutorial": "💡 避坑指南：\n這裏的素材多為真實影視風格，若用於 Unity 或 Unreal 時，需注意轉為 Sprite Sheet 或搭配粒子系統的材質球設定。"
+            },
+            {
+                "title": "BBC Sound Effects",
+                "url": "https://sound-effects.bbcrewind.co.uk/",
+                "tags": ["遊戲設計", "動態設計", "寫實環境音"],
+                "description": "由 BBC 官方釋出的龐大珍貴音效庫，包含數萬種大自然、歷史機械、城市環境的真實錄音。",
+                "tutorial": "💡 版權注意：\n其釋出的素材在個人非商業用途、教學與研究上是完全免費使用的，若要進行商業發售需確認其授權規範。"
+            },
+            {
+                "title": "Production Crate",
+                "url": "https://productioncrate.com/",
+                "tags": ["遊戲設計", "動態設計", "獨立製片資源"],
+                "description": "獨立遊戲與好萊塢製片最愛的特效渲染與 3D 資產站，提供大量現成的動態特效與低多邊形模型。",
+                "tutorial": "💡 實用技巧：\n每天都有免費下載額度，其中的獨立音效（如選單點擊音、升級音）非常適合獨立遊戲直接套用。"
+            },
+            {
+                "title": "Unity Asset Store",
+                "url": "https://assetstore.unity.com/",
+                "tags": ["遊戲設計", "角色設計", "外掛功能"],
+                "description": "Unity 引擎官方資產商店，除了美術素材，更包含大量現成的 C# 腳本、工具、與核心遊戲機制模組。",
+                "tutorial": "💡 精選推薦：\n多留意每個月的免費贈送（Publisher of the Month）或是限時 10 美元特價，可以低成本屯到功能強大的外掛。"
+            },
+            {
+                "title": "AmbientCG",
+                "url": "https://ambientcg.com/",
+                "tags": ["遊戲設計", "PBR貼圖", "材質球"],
+                "description": "全站素材皆為 CC0 規範的免費高解析度 PBR 材質球貼圖網站，包含金屬、磚牆、地面等無縫貼圖。",
+                "tutorial": "💡 效能指南：\n獨立遊戲開發建議下載 1K 或 2K 的解析度即可，4K 以上的貼圖容易導致打包後的遊戲容量過大且耗費記憶體。"
+            },
+            {
+                "title": "Unreal Engine Marketplace",
+                "url": "https://www.unrealengine.com/marketplace/",
+                "tags": ["遊戲設計", "動態設計", "角色設計"],
+                "description": "Unreal 引擎官方商店，以極致的次世代畫面、寫實 3D 模型與強大的藍圖系統資源著稱。",
+                "tutorial": "💡 實用技巧：\nEpic Games 每個月底都會舉辦「當月免費（Free for the Month）」活動，許多原價數千元的頂級場景與功能模組都會限時永久免費，必拿！"
+            },
+            {
+                "title": "Kenney",
+                "url": "https://kenney.nl/",
+                "tags": ["遊戲設計", "萬用素材", "原型開發"],
+                "description": "被譽為遊戲開發界「資產之王」的免費無版權素材站，提供數萬個極簡高質感的 2D、3D、音效與介面資產。",
+                "tutorial": "💡 實用技巧：\n極力推薦在開發遊戲初期（Prototype 階段）使用他們的 Prototype Textures，可以快速搭建出空間感與物理測試場景。"
+            },
+            {
+                "title": "Mixamo",
+                "url": "https://www.mixamo.com/",
+                "tags": ["遊戲設計", "動態設計", "角色設計"],
+                "description": "Adobe 旗下的免費 3D 角色動態生成器，只要上傳模型，就能自動幫你套用數千種跑步、戰鬥、舞蹈等動作。",
+                "tutorial": "💡 實用技巧：\n下載時建議選擇 'FBX for Unity' 或對應引擎的格式，並包含 Skin，匯入引擎後可直接無縫套用人形（Humanoid）動畫骨骼。"
+            },
+            {
+                "title": "OpenGameArt",
+                "url": "https://opengameart.org/",
+                "tags": ["遊戲設計", "開源資源", "2D/3D美工"],
+                "description": "最具代表性的開源遊戲美工與音樂集散地，包含大量的免費 2D 骨骼動畫、音效與像素畫。",
+                "tutorial": "💡 避坑指南：\n下載時請務必注意版權宣告（CC0, CC-BY 等）。如果是商業專案，建議優先篩選 CC0（公眾領域貢獻宣告）的素材。"
+            },
+            {
+                "title": "RPG Maker",
+                "url": "https://www.rpgmakerweb.com/",
+                "tags": ["遊戲設計", "像素素材", "經典日系"],
+                "description": "RPG 製作大師的官方素材庫，包含大量復古街機風格、日系奇幻風格的像素角色、地圖元件（Tilesets）與配樂。",
+                "tutorial": "💡 實用技巧：\n即便不使用其專屬引擎，其標準的 32x32 或 48x48 地圖格規格，也非常適合拿來作為各式 2D 像素遊戲的底圖參考。"
+            },
+            {
+                "title": "Coolors",
+                "url": "https://coolors.co/",
+                "tags": ["企業識別設計", "包裝設計", "色彩靈感"],
+                "description": "超強大的自動配色產生器，能夠快速生成符合品牌調性的完美色票，並匯出為多種格式。",
+                "tutorial": "💡 實用技巧：\n遇到喜歡的單一顏色可以點擊「鎖定」，再按空白鍵讓系統自動幫你搭配剩下和諧的顏色，非常適合用來制定企業的標準色（Primary Colors）。"
+            },
+            {
+                "title": "Google Fonts",
+                "url": "https://fonts.google.com/",
+                "tags": ["企業識別設計", "包裝設計", "網頁字型"],
+                "description": "Google 官方提供的免費開源字體庫，支援網頁即時預覽，是企業建立網站與數位視覺的首選。",
+                "tutorial": "💡 效能指南：\n在網站引入字體時，建議只勾選需要的字重（如 Regular, Bold），並善用 Noto Sans 系列來確保多國語言的品牌字體一致性。"
+            },
+            {
+                "title": "FontAwesome",
+                "url": "https://fontawesome.com/",
+                "tags": ["企業識別設計", "向量圖標", "網頁開發"],
+                "description": "全球最知名的向量圖標庫，提供數萬種標準化 Icon，能確保企業網站與 APP 的介面符號高度一致。",
+                "tutorial": "💡 開發整合：\n開發者可直接複製 SVG 程式碼或透過 CDN 引入，支援 CSS 變色與大小調整，完全不失真，是建立品牌 UI 規範的必備工具。"
+            },
+            {
+                "title": "Canva",
+                "url": "https://www.canva.com/",
+                "tags": ["企業識別設計", "插畫設計", "社群模板"],
+                "description": "廣受歡迎的線上設計工具，內建海量模板，讓非設計師也能快速產出專業的品牌簡報與社群圖文。",
+                "tutorial": "💡 品牌一致性：\n升級版提供「品牌套件（Brand Kit）」功能，可將企業的專屬字體、Logo 與色票鎖定，方便跨部門團隊協作而不跑版。"
+            },
+            {
+                "title": "WebGradients",
+                "url": "https://webgradients.com/",
+                "tags": ["企業識別設計", "漸包裝設計層配色", "CSS語法"],
+                "description": "精選 180 種優雅漸層配色的免費資源，一鍵即可複製 CSS 語法或下載 PNG，讓品牌視覺瞬間升級。",
+                "tutorial": "💡 實用技巧：\n非常適合作為企業網站的背景、APP 登入畫面或是簡報的過場底圖，能營造出簡約又不失現代科技感的視覺層次。"
+            },
+            {
+                "title": "Flaticon",
+                "url": "https://www.flaticon.com/",
+                "tags": ["企業識別設計", "SVG素材", "簡報圖標"],
+                "description": "數量最龐大的免費 icon 下載站，提供 SVG、PNG 等格式，非常適合用來製作企業簡報與 Infographic（資訊圖表）。",
+                "tutorial": "💡 避坑指南：\n免費版需標註原作者（Attribution），若為企業正式商用或品牌對外發表，建議購買授權或篩選免標註的素材以免侵權。"
+            },
+            {
+                "title": "Nipponcolors",
+                "url": "https://nipponcolors.com/",
+                "tags": ["企業識別設計", "包裝設計", "質感配色"],
+                "description": "收錄日本傳統色彩的絕美網站，提供精準的 CMYK 與 RGB 色值，適合打造具備人文質感與寧靜氛圍的品牌。",
+                "tutorial": "💡 設計應用：\n網站右側的「MUNSELL」按鈕點擊後會開啟全螢幕的色彩流動特效，是尋找質感配色與東方美學品牌的極佳靈感來源。"
+            },
+            {
+                "title": "Fontspace",
+                "url": "https://www.fontspace.com/",
+                "tags": ["企業識別設計", "包裝設計", "字體下載"],
+                "description": "擁有超過十萬款設計師上傳的免費字體，介面乾淨無廣告，並提供極為便利的自訂文字即時預覽功能。",
+                "tutorial": "💡 授權注意：\n下載前請務必勾選搜尋列旁邊的「Commercial-use（商用授權）」標籤，確保下載的字體可合法用於企業 Logo 或商業營利行為。"
+            },
+            {
+                "title": "DaFont",
+                "url": "https://www.dafont.com/",
+                "tags": ["企業識別設計", "包裝設計", "Logo發想"],
+                "description": "老牌且資源最豐富的英文字體寶庫，涵蓋哥德、手寫、科幻等極端風格，適合用在標誌（Logo）設計的初步發想。",
+                "tutorial": "💡 避坑指南：\n這裡的字體品質參差不齊，且大多為「個人使用免費（Free for personal use）」，企業商用務必點擊作者連結購買授權，否則極易引發版權糾紛。"
+            },
+            {
+                "title": "Pacdora",
+                "url": "https://www.pacdora.com/",
+                "tags": ["包裝設計", "3D模型", "刀模產生器"],
+                "description": "強大的線上 3D 包裝設計工具，內建海量刀模圖與可自訂材質的立體 Mockup，讓包裝提案更具說服力。",
+                "tutorial": "💡 實用技巧：\n可以直接在線上調整紙張厚度、光澤與光源角度，甚至能一鍵匯出包含展開圖與 3D 旋轉展示的影片，非常適合用來跟客戶提案。"
+            },
+            {
+                "title": "LottieFiles",
+                "url": "https://lottiefiles.com/",
+                "tags": ["插畫設計", "向量動畫", "UI微動態"],
+                "description": "全球最大的 Lottie 動畫庫，提供體積極小、不失真的開源向量動畫，極大提升網頁與 APP 的互動質感。",
+                "tutorial": "💡 效能指南：\nLottie 的檔案大小比傳統 GIF 小非常多，且邊緣絕對清晰。可以直接透過其網站提供的 JSON 語法無縫嵌入到網頁代碼中。"
+            },
+            {
+                "title": "Flaticon",
+                "url": "https://www.flaticon.com/",
+                "tags": ["插畫設計", "向量圖標", "SVG素材"],
+                "description": "全球最大的免費 icon 下載站，除了極簡圖標外，也提供許多精美的彩色插畫風格圖案與貼紙。",
+                "tutorial": "💡 實用技巧：\n可以善用網站內建的「編輯（Edit）」功能，直接在網頁上將插畫的顏色改成你的品牌主色調後再下載，維持視覺一致性。"
+            },
+            {
+                "title": "Irasutoya (いらすとや)",
+                "url": "https://www.irasutoya.com/",
+                "tags": ["插畫設計", "日系手繪", "免版權圖庫"],
+                "description": "日本最知名的免費插畫圖庫，畫風溫馨可愛且涵蓋的生活情境極度廣泛，從日常用品到奇葩迷因應有盡有。",
+                "tutorial": "💡 授權注意：\n雖然是免費素材，但如果同一個商業專案（如一支影片、一本手冊）使用超過 20 張以上的圖片，就需要向作者付費購買商用授權喔！"
+            },
+            {
+                "title": "Vecteezy",
+                "url": "https://www.vecteezy.com/",
+                "tags": ["插畫設計", "向量圖庫", "商用素材"],
+                "description": "老牌的免費向量素材網，提供高質感的背景圖、花紋、以及可無限放大的 EPS/AI 插畫原始檔。",
+                "tutorial": "💡 避坑指南：\n搜尋時記得在左側過濾器勾選「Free License」，下載後若是免費方案需附上來源連結，若不想標示來源建議購買 Pro 方案。"
+            },
+            {
+                "title": "MotionElements",
+                "url": "https://www.motionelements.com/zh-hant/",
+                "tags": ["動態設計", "影片模板", "特效轉場"],
+                "description": "亞洲最大的無版權影音素材庫，提供大量適用於 After Effects、Premiere 的專案模板、轉場特效與背景音樂。",
+                "tutorial": "💡 精選推薦：\n他們每個禮拜都有釋出「免費下載」的特效素材包與 AE 模板，非常適合動態設計師與 Youtuber 收藏備用！"
+            }            
+        ]
+    }
+}
