@@ -1,0 +1,7 @@
+[
+  {
+    "key": "shift+f6",
+    "command": "extension.liveServer.goOnline",
+    "when": "editorTextFocus"
+  }
+]

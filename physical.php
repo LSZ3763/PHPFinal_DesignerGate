@@ -33,7 +33,7 @@
     echo '</div>';
 
     echo '<div class="square-button-container">';
-    echo '<br/><a href="Mainpage.php" class="square-button">返回首頁</a>';
+    echo '<br/><a href="index.php" class="square-button">返回首頁</a>';
     echo '</div>';
 ?>
 </body>

@@ -1,0 +1,18 @@
+{
+  "php.validate.executablePath": "C:\\xampp\\php\\php.exe",
+  "php.validate.run": "onSave",
+  "php.validate.validateOnChange": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": false,
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[php]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "open-php-html-js-in-browser.documentRootFolder": "c:\\xampp\\htdocs",
+  "open-php-html-js-in-browser.baseUrl": "http://localhost:8000/Final/"
+}
